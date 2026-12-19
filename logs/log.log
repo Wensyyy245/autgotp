@@ -1,0 +1,779 @@
+[19.12.26 21:10:07][main.py][89]> D: ------------------------------------------------------------------
+[19.12.26 21:11:58][main.py][89]> D: ------------------------------------------------------------------
+[19.12.26 21:11:58][main.py][118]> I: Загружаю конфиг _main.cfg...
+[19.12.26 21:11:58][main.py][123]> I: Загружаю конфиг auto_response.cfg...
+[19.12.26 21:11:58][main.py][127]> I: Загружаю конфиг auto_delivery.cfg...
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из handlers.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из announcements.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из plugins.chatgpt_plus.py зарегистрированы.
+[19.12.26 21:11:58][bot.py][1271]> I: Telegram бот инициализирован.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.auto_response_cp.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.auto_delivery_cp.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.config_loader_cp.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.templates_cp.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.plugins_cp.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.file_uploader.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.authorized_users_cp.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.proxy_cp.py зарегистрированы.
+[19.12.26 21:11:58][cardinal.py][1066]> I: Хэндлеры из tg_bot.default_cp.py зарегистрированы.
+[19.12.26 21:12:15][bot.py][1281]> I: Telegram бот @funpaygptautobot запущен.
+[19.12.26 21:12:16][bot.py][315]> W: @valer_ia566 (ID: 8675627034) попытался получить доступ к ПУ. Сдерживаю его как могу!
+[19.12.26 21:12:21][cardinal.py][374]> I: 
+[19.12.26 21:12:21][cardinal.py][374]> I: ------------------------------------------------------------
+[19.12.26 21:12:21][cardinal.py][374]> I: * Добрый вечер, ParadiseDLC.                               *
+[19.12.26 21:12:21][cardinal.py][374]> I: * Ваш ID: 13925298.                                        *
+[19.12.26 21:12:21][cardinal.py][374]> I: * Ваш текущий баланс: 1322.44 RUB | 0.0 USD | 0.0 EUR      *
+[19.12.26 21:12:21][cardinal.py][374]> I: * Удачной торговли!                                        *
+[19.12.26 21:12:21][cardinal.py][374]> I: ------------------------------------------------------------
+[19.12.26 21:12:21][cardinal.py][374]> I: 
+[19.12.26 21:12:21][cardinal.py][402]> I: Получаю данные о лотах и категориях...
+[19.12.26 21:12:22][cardinal.py][438]> I: Обновил информацию о лотах (28) и категориях (6) профиля.
+[19.12.26 21:12:22][cardinal.py][442]> I: Обновил информацию о лотах (28) и категориях (6) профиля (TG ПУ).
+[19.12.26 21:12:22][cardinal.py][802]> I: Цикл автоподнятия лотов запущен (это не значит, что автоподнятие лотов включено).
+[19.12.26 21:12:22][cardinal.py][822]> I: Цикл обновления сессии запущен.
+[19.12.26 21:12:28][bot.py][315]> W: @valer_ia566 (ID: 8675627034) попытался получить доступ к ПУ. Сдерживаю его как могу!
+[19.12.26 21:12:31][bot.py][235]> E: Произошла ошибка при выполнении хэндлера Telegram бота.
+[19.12.26 21:12:31][bot.py][236]> D: TRACEBACK
+Traceback (most recent call last):
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 404, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 1061, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 419, in connect
+    self.sock = ssl_wrap_socket(
+                ~~~~~~~~~~~~~~~^
+        sock=conn,
+        ^^^^^^^^^^
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\ssl_.py", line 458, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(
+        sock, context, tls_in_tls, server_hostname=server_hostname
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\ssl_.py", line 502, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 469, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1087, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1383, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+TimeoutError: _ssl.c:1015: The handshake operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 489, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<8 lines>...
+        timeout=timeout,
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 802, in urlopen
+    retries = retries.increment(
+        method, url, error=e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\retry.py", line 552, in increment
+    raise six.reraise(type(error), error, _stacktrace)
+          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\packages\six.py", line 770, in reraise
+    raise value
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 716, in urlopen
+    httplib_response = self._make_request(
+        conn,
+    ...<5 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 407, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 358, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, "Read timed out. (read timeout=%s)" % timeout_value
+    )
+urllib3.exceptions.ReadTimeoutError: SOCKSHTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\tg_bot\bot.py", line 233, in run_handler
+    handler(message)
+    ~~~~~~~^^^^^^^^^
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\tg_bot\bot.py", line 316, in reg_admin
+    self.bot.send_message(m.chat.id, text, reply_markup=kb_links)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1668, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        reply_markup=reply_markup, parse_mode=parse_mode, disable_notification=disable_notification,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        timeout=timeout, entities=entities, protect_content=protect_content, message_thread_id=message_thread_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 264, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 158, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 587, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 701, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 578, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: SOCKSHTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+[19.12.26 21:12:34][bot.py][310]> W: @valer_ia566 (ID: 8675627034) получил доступ к ПУ.
+[19.12.26 21:12:41][bot.py][235]> E: Произошла ошибка при выполнении хэндлера Telegram бота.
+[19.12.26 21:12:41][bot.py][236]> D: TRACEBACK
+Traceback (most recent call last):
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 716, in urlopen
+    httplib_response = self._make_request(
+        conn,
+    ...<5 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 404, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 1061, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 419, in connect
+    self.sock = ssl_wrap_socket(
+                ~~~~~~~~~~~~~~~^
+        sock=conn,
+        ^^^^^^^^^^
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\ssl_.py", line 458, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(
+        sock, context, tls_in_tls, server_hostname=server_hostname
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\ssl_.py", line 502, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 469, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1087, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1383, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 489, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<8 lines>...
+        timeout=timeout,
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 802, in urlopen
+    retries = retries.increment(
+        method, url, error=e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\retry.py", line 594, in increment
+    raise MaxRetryError(_pool, url, error or ResponseError(cause))
+urllib3.exceptions.MaxRetryError: SOCKSHTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9063696809:AAGgO75OnxWEgR9JAX4qoegc4-s2w3VZs-0/sendMessage?chat_id=8675627034&text=%D0%92%D1%8B%D0%B1%D0%B5%D1%80%D0%B8+%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E+%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA.&reply_markup=%7B%22inline_keyboard%22%3A+%5B%5B%7B%22text%22%3A+%22%5Cud83d%5Cudde3%5Cufe0f+%5Cu042f%5Cu0437%5Cu044b%5Cu043a%22%2C+%22callback_data%22%3A+%222%3Alang%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cu2699%5Cufe0f+%5Cu0413%5Cu043b%5Cu043e%5Cu0431%5Cu0430%5Cu043b%5Cu044c%5Cu043d%5Cu044b%5Cu0435+%5Cu043f%5Cu0435%5Cu0440%5Cu0435%5Cu043a%5Cu043b%5Cu044e%5Cu0447%5Cu0430%5Cu0442%5Cu0435%5Cu043b%5Cu0438%22%2C+%22callback_data%22%3A+%222%3Amain%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83d%5Cudd14+%5Cu041d%5Cu0430%5Cu0441%5Cu0442%5Cu0440%5Cu043e%5Cu0439%5Cu043a%5Cu0438+%5Cu0443%5Cu0432%5Cu0435%5Cu0434%5Cu043e%5Cu043c%5Cu043b%5Cu0435%5Cu043d%5Cu0438%5Cu0439%22%2C+%22callback_data%22%3A+%222%3Atg%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83e%5Cudd16+%5Cu041d%5Cu0430%5Cu0441%5Cu0442%5Cu0440%5Cu043e%5Cu0439%5Cu043a%5Cu0438+%5Cu0430%5Cu0432%5Cu0442%5Cu043e%5Cu043e%5Cu0442%5Cu0432%5Cu0435%5Cu0442%5Cu0430%22%2C+%22callback_data%22%3A+%222%3Aar%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83d%5Cudce6+%5Cu041d%5Cu0430%5Cu0441%5Cu0442%5Cu0440%5Cu043e%5Cu0439%5Cu043a%5Cu0438+%5Cu0430%5Cu0432%5Cu0442%5Cu043e-%5Cu0432%5Cu044b%5Cu0434%5Cu0430%5Cu0447%5Cu0438%22%2C+%22callback_data%22%3A+%222%3Aad%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83e%5Cudde9+%5Cu041f%5Cu043b%5Cu0430%5Cu0433%5Cu0438%5Cu043d%5Cu044b%22%2C+%22callback_data%22%3A+%2244%3A0%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83d%5Cudcdd+%5Cu0417%5Cu0430%5Cu0433%5Cu043e%5Cu0442%5Cu043e%5Cu0432%5Cu043a%5Cu0438+%5Cu043e%5Cu0442%5Cu0432%5Cu0435%5Cu0442%5Cu043e%5Cu0432%22%2C+%22callback_data%22%3A+%2225%3A0%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cu25b6%5Cufe0f+%5Cu0414%5Cu0430%5Cu043b%5Cu0435%5Cu0435%22%2C+%22callback_data%22%3A+%2254%22%7D%5D%5D%7D&parse_mode=HTML (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\tg_bot\bot.py", line 233, in run_handler
+    handler(message)
+    ~~~~~~~^^^^^^^^^
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\tg_bot\bot.py", line 334, in send_settings_menu
+    self.bot.send_message(m.chat.id, _("desc_main"), reply_markup=skb.SETTINGS_SECTIONS())
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1668, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        reply_markup=reply_markup, parse_mode=parse_mode, disable_notification=disable_notification,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        timeout=timeout, entities=entities, protect_content=protect_content, message_thread_id=message_thread_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 264, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 158, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 587, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 701, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 563, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: SOCKSHTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9063696809:AAGgO75OnxWEgR9JAX4qoegc4-s2w3VZs-0/sendMessage?chat_id=8675627034&text=%D0%92%D1%8B%D0%B1%D0%B5%D1%80%D0%B8+%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E+%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA.&reply_markup=%7B%22inline_keyboard%22%3A+%5B%5B%7B%22text%22%3A+%22%5Cud83d%5Cudde3%5Cufe0f+%5Cu042f%5Cu0437%5Cu044b%5Cu043a%22%2C+%22callback_data%22%3A+%222%3Alang%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cu2699%5Cufe0f+%5Cu0413%5Cu043b%5Cu043e%5Cu0431%5Cu0430%5Cu043b%5Cu044c%5Cu043d%5Cu044b%5Cu0435+%5Cu043f%5Cu0435%5Cu0440%5Cu0435%5Cu043a%5Cu043b%5Cu044e%5Cu0447%5Cu0430%5Cu0442%5Cu0435%5Cu043b%5Cu0438%22%2C+%22callback_data%22%3A+%222%3Amain%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83d%5Cudd14+%5Cu041d%5Cu0430%5Cu0441%5Cu0442%5Cu0440%5Cu043e%5Cu0439%5Cu043a%5Cu0438+%5Cu0443%5Cu0432%5Cu0435%5Cu0434%5Cu043e%5Cu043c%5Cu043b%5Cu0435%5Cu043d%5Cu0438%5Cu0439%22%2C+%22callback_data%22%3A+%222%3Atg%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83e%5Cudd16+%5Cu041d%5Cu0430%5Cu0441%5Cu0442%5Cu0440%5Cu043e%5Cu0439%5Cu043a%5Cu0438+%5Cu0430%5Cu0432%5Cu0442%5Cu043e%5Cu043e%5Cu0442%5Cu0432%5Cu0435%5Cu0442%5Cu0430%22%2C+%22callback_data%22%3A+%222%3Aar%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83d%5Cudce6+%5Cu041d%5Cu0430%5Cu0441%5Cu0442%5Cu0440%5Cu043e%5Cu0439%5Cu043a%5Cu0438+%5Cu0430%5Cu0432%5Cu0442%5Cu043e-%5Cu0432%5Cu044b%5Cu0434%5Cu0430%5Cu0447%5Cu0438%22%2C+%22callback_data%22%3A+%222%3Aad%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83e%5Cudde9+%5Cu041f%5Cu043b%5Cu0430%5Cu0433%5Cu0438%5Cu043d%5Cu044b%22%2C+%22callback_data%22%3A+%2244%3A0%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cud83d%5Cudcdd+%5Cu0417%5Cu0430%5Cu0433%5Cu043e%5Cu0442%5Cu043e%5Cu0432%5Cu043a%5Cu0438+%5Cu043e%5Cu0442%5Cu0432%5Cu0435%5Cu0442%5Cu043e%5Cu0432%22%2C+%22callback_data%22%3A+%2225%3A0%22%7D%5D%2C+%5B%7B%22text%22%3A+%22%5Cu25b6%5Cufe0f+%5Cu0414%5Cu0430%5Cu043b%5Cu0435%5Cu0435%22%2C+%22callback_data%22%3A+%2254%22%7D%5D%5D%7D&parse_mode=HTML (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+[19.12.26 21:15:24][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем cltude7 (CID: 310746680):
+[19.12.26 21:15:24][handlers.py][109]> I: └───> cltude7: привет для кодекса подойдет?
+[19.12.26 21:16:16][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем cltude7 (CID: 310746680):
+[19.12.26 21:16:16][handlers.py][109]> I: └───> ParadiseDLC: Привет, для кодекса - нет, номер не подтвержден
+[19.12.26 21:19:18][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 2 для чата 8675627034 на True.
+[19.12.26 21:19:19][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 4 для чата 8675627034 на True.
+[19.12.26 21:19:20][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 8 для чата 8675627034 на True.
+[19.12.26 21:19:23][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 6 для чата 8675627034 на True.
+[19.12.26 21:19:24][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 7 для чата 8675627034 на True.
+[19.12.26 21:19:25][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 5 для чата 8675627034 на True.
+[19.12.26 21:19:25][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 9 для чата 8675627034 на True.
+[19.12.26 21:19:26][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 3 для чата 8675627034 на True.
+[19.12.26 21:19:28][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 1 для чата 8675627034 на True.
+[19.12.26 21:19:30][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 10 для чата 8675627034 на True.
+[19.12.26 21:19:31][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 5r для чата 8675627034 на True.
+[19.12.26 21:19:31][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 5r для чата 8675627034 на False.
+[19.12.26 21:19:33][bot.py][1005]> I: @valer_ia566 (ID: 8675627034) переключил уведомления 5r для чата 8675627034 на True.
+[19.12.26 21:21:20][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем YAPOPUSKNEBEYTEMENa (CID: 310748625):
+[19.12.26 21:21:20][handlers.py][109]> I: └───> YAPOPUSKNEBEYTEMENa: личный?
+[19.12.26 21:22:38][cardinal.py][661]> I: Отправил сообщение в чат users-13263687-13925298.
+[19.12.26 21:22:42][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем YAPOPUSKNEBEYTEMENa (CID: 310748625):
+[19.12.26 21:22:42][handlers.py][109]> I: └───> ParadiseDLC: Привет, аккаунт общий
+[19.12.26 21:23:33][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:23:33][handlers.py][109]> I: └───> Akkbuyer46256: а че так дешево
+[19.12.26 21:23:49][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:23:50][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:23:50][handlers.py][109]> I: └───> ParadiseDLC: Просто дешево
+[19.12.26 21:23:59][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:23:59][handlers.py][109]> I: └───> Akkbuyer46256: upi?
+[19.12.26 21:24:04][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:24:04][handlers.py][109]> I: └───> Akkbuyer46256: или какой
+[19.12.26 21:24:46][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:24:46][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:24:46][handlers.py][109]> I: └───> ParadiseDLC: Не шарю в этом, расшифруй
+[19.12.26 21:24:59][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:24:59][handlers.py][109]> I: └───> Akkbuyer46256: ну у тебя какой акк с чего ты получил сабку
+[19.12.26 21:25:04][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:25:04][handlers.py][109]> I: └───> Akkbuyer46256: upi pix и т.д.
+[19.12.26 21:25:14][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:25:17][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:25:17][handlers.py][109]> I: └───> ParadiseDLC: Прост закупил по дешману
+[19.12.26 21:27:36][handlers.py][470]> I: Новый заказ! ID: #F1K2VP4L
+[19.12.26 21:27:36][handlers.py][520]> I: Лот не найден в конфиге авто-выдачи!
+[19.12.26 21:27:36][handlers.py][632]> I: Получаю информацию о лотах...
+[19.12.26 21:27:44][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:27:44][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:27:44][handlers.py][109]> I: └───> FunPay: Покупатель Akkbuyer46256 оплатил заказ #F1K2VP4L. ChatGPT, Аккаунты, 🌟 [Plus] Аккаунт ChatGPT PLUS👑ПОДПИСКА НА МЕСЯЦ🔥, Продажа, Plus.
+[19.12.26 21:27:44][handlers.py][113]> I:       Akkbuyer46256, не забудьте потом нажать кнопку «Подтвердить выполнение заказа».
+[19.12.26 21:27:44][handlers.py][111]> I:       ParadiseDLC: 🔑 Твой аккаунт · заявка #947
+[19.12.26 21:27:44][handlers.py][113]> I:       
+[19.12.26 21:27:44][handlers.py][113]> I:       houchinantonella@googlemail.com----Nhincaigi7979----E7BLY3S4KXP5ZIMJMALOF4EL7GONYKPU
+[19.12.26 21:27:44][handlers.py][113]> I:       
+[19.12.26 21:27:44][handlers.py][113]> I:       Формат: логин----пароль----2FA. Сохрани данные и никому их не пересылай.
+[19.12.26 21:27:44][handlers.py][113]> I:       
+[19.12.26 21:27:44][handlers.py][113]> I:       🔐 Как получить код 2FA для входа
+[19.12.26 21:27:44][handlers.py][113]> I:       1. Открой сайт 2fa.live (https://2fa.live/).
+[19.12.26 21:27:44][handlers.py][113]> I:       2. Вставь в поле на сайте ключ 2FA — последнюю часть строки после «----»:
+[19.12.26 21:27:44][handlers.py][113]> I:       E7BLY3S4KXP5ZIMJMALOF4EL7GONYKPU
+[19.12.26 21:27:44][handlers.py][113]> I:       3. Нажми «Submit» — сайт покажет 6-значный код. Введи его при входе в аккаунт.
+[19.12.26 21:27:44][handlers.py][113]> I:       Код меняется каждые 30 секунд: если не подошёл, получи новый.
+[19.12.26 21:27:49][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:27:49][handlers.py][109]> I: └───> ParadiseDLC: Спасибо за заказ #F1K2VP4L!
+[19.12.26 21:27:49][handlers.py][113]> I:       Команды в этом чате
+[19.12.26 21:27:49][handlers.py][113]> I:       !замена — запросить замену
+[19.12.26 21:27:49][handlers.py][113]> I:       !инструкция — как войти в аккаунт
+[19.12.26 21:27:49][handlers.py][113]> I:       !помощь — позвать продавца
+[19.12.26 21:28:39][runner.py][867]> E: Произошла ошибка при получении событий. (ничего страшного, если это сообщение появляется нечасто).
+[19.12.26 21:28:39][runner.py][869]> D: TRACEBACK
+Traceback (most recent call last):
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 468, in _make_request
+    six.raise_from(e, None)
+    ~~~~~~~~~~~~~~^^^^^^^^^
+  File "<string>", line 3, in raise_from
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 463, in _make_request
+    httplib_response = conn.getresponse()
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 723, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1315, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1149, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 489, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<8 lines>...
+        timeout=timeout,
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 802, in urlopen
+    retries = retries.increment(
+        method, url, error=e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 59, in increment
+    raise error.with_traceback(_stacktrace)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 716, in urlopen
+    httplib_response = self._make_request(
+        conn,
+    ...<5 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 358, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, "Read timed out. (read timeout=%s)" % timeout_value
+    )
+urllib3.exceptions.ReadTimeoutError: SOCKSHTTPSConnectionPool(host='funpay.com', port=443): Read timed out. (read timeout=10)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\updater\runner.py", line 830, in listen
+    updates_objects = self.get_updates()["objects"]
+                      ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\updater\runner.py", line 442, in get_updates
+    response = self.account.abuse_runner(last_msg_event_tag=self.__last_msg_event_tag,
+                                           last_order_event_tag=self.__last_order_event_tag)
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 598, in abuse_runner
+    return self.runner.get_result(payload_data)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\updater\runner.py", line 225, in get_result
+    raise result
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\updater\runner.py", line 355, in loop
+    result = self.account.runner_request(self.__fill_request_data(request_data))
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 511, in runner_request
+    response = self.method("post", "runner/", headers, payload, raise_not_200=True)
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 313, in method
+    response = self.session.request(url=link, data=payload, allow_redirects=False, **kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 587, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 701, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 578, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: SOCKSHTTPSConnectionPool(host='funpay.com', port=443): Read timed out. (read timeout=10)
+[19.12.26 21:29:53][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:29:53][handlers.py][109]> I: └───> Akkbuyer46256: https://sfunpay.com/s/chat/13/29/1329fqvqudx2ypjwblax.jpg
+[19.12.26 21:30:06][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:30:06][handlers.py][109]> I: └───> Akkbuyer46256: и тут не 30д
+[19.12.26 21:30:34][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:30:36][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:30:36][handlers.py][109]> I: └───> ParadiseDLC: Замену возьми
+[19.12.26 21:30:45][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:30:45][handlers.py][109]> I: └───> Akkbuyer46256: !замега
+[19.12.26 21:30:45][handlers.py][111]> I:       Akkbuyer46256: !замена
+[19.12.26 21:30:46][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:30:50][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:30:50][handlers.py][109]> I: └───> ParadiseDLC: Продавцу уже отправлено ваше обращение, ждите ответа.
+[19.12.26 21:32:03][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:32:07][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:32:07][handlers.py][109]> I: └───> ParadiseDLC: Выдалась? Я не за пк просто
+[19.12.26 21:32:16][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:32:16][handlers.py][109]> I: └───> Akkbuyer46256: нет
+[19.12.26 21:32:57][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:32:59][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:32:59][handlers.py][109]> I: └───> ParadiseDLC: Бля
+[19.12.26 21:33:11][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:33:16][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:33:16][handlers.py][109]> I: └───> ParadiseDLC: Часик подождешь? Приду выдам
+[19.12.26 21:33:20][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:33:20][handlers.py][109]> I: └───> Akkbuyer46256: емае
+[19.12.26 21:33:20][handlers.py][111]> I:       Akkbuyer46256: ладно
+[19.12.26 21:34:14][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:34:16][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:34:16][handlers.py][109]> I: └───> ParadiseDLC: Пасиб
+[19.12.26 21:34:51][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:34:51][handlers.py][109]> I: └───> Akkbuyer46256: мб еще раз попробовать?
+[19.12.26 21:34:51][handlers.py][111]> I:       Akkbuyer46256: !замена
+[19.12.26 21:34:52][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:34:56][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:34:56][handlers.py][109]> I: └───> ParadiseDLC: Продавцу уже отправлено ваше обращение, ждите ответа.
+[19.12.26 21:35:17][cardinal.py][661]> I: Отправил сообщение в чат users-12089080-13925298.
+[19.12.26 21:35:17][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 21:35:17][handlers.py][109]> I: └───> ParadiseDLC: Д плагин ебанутый пишет покупатель просит ручную замену, хотя я ставил автоматическую
+[19.12.26 21:51:18][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:51:18][handlers.py][109]> I: └───> DontBabyCry: Привет, есть в наличии?
+[19.12.26 21:51:52][cardinal.py][661]> I: Отправил сообщение в чат users-2384513-13925298.
+[19.12.26 21:51:56][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:51:56][handlers.py][109]> I: └───> ParadiseDLC: Привет, да
+[19.12.26 21:52:27][handlers.py][470]> I: Новый заказ! ID: #R9ENKHJT
+[19.12.26 21:52:27][handlers.py][520]> I: Лот не найден в конфиге авто-выдачи!
+[19.12.26 21:52:27][handlers.py][632]> I: Получаю информацию о лотах...
+[19.12.26 21:52:28][cardinal.py][661]> I: Отправил сообщение в чат users-2384513-13925298.
+[19.12.26 21:52:28][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:52:28][handlers.py][109]> I: └───> FunPay: Покупатель DontBabyCry оплатил заказ #R9ENKHJT. ChatGPT, Аккаунты, 🌟 [Plus] Аккаунт ChatGPT PLUS👑ПОДПИСКА НА МЕСЯЦ🔥, Продажа, Plus, 2 шт.
+[19.12.26 21:52:28][handlers.py][113]> I:       DontBabyCry, не забудьте потом нажать кнопку «Подтвердить выполнение заказа».
+[19.12.26 21:52:28][handlers.py][111]> I:       ParadiseDLC: 🔑 Твой аккаунт · заявка #947
+[19.12.26 21:52:28][handlers.py][113]> I:       
+[19.12.26 21:52:28][handlers.py][113]> I:       houchinantonella@googlemail.com----Nhincaigi7979----E7BLY3S4KXP5ZIMJMALOF4EL7GONYKPU
+[19.12.26 21:52:28][handlers.py][113]> I:       
+[19.12.26 21:52:28][handlers.py][113]> I:       Формат: логин----пароль----2FA. Сохрани данные и никому их не пересылай.
+[19.12.26 21:52:28][handlers.py][113]> I:       
+[19.12.26 21:52:28][handlers.py][113]> I:       🔐 Как получить код 2FA для входа
+[19.12.26 21:52:28][handlers.py][113]> I:       1. Открой сайт 2fa.live (https://2fa.live/).
+[19.12.26 21:52:28][handlers.py][113]> I:       2. Вставь в поле на сайте ключ 2FA — последнюю часть строки после «----»:
+[19.12.26 21:52:28][handlers.py][113]> I:       E7BLY3S4KXP5ZIMJMALOF4EL7GONYKPU
+[19.12.26 21:52:28][handlers.py][113]> I:       3. Нажми «Submit» — сайт покажет 6-значный код. Введи его при входе в аккаунт.
+[19.12.26 21:52:28][handlers.py][113]> I:       Код меняется каждые 30 секунд: если не подошёл, получи новый.
+[19.12.26 21:52:32][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:52:32][handlers.py][109]> I: └───> ParadiseDLC: Спасибо за заказ #R9ENKHJT!
+[19.12.26 21:52:32][handlers.py][113]> I:       Команды в этом чате
+[19.12.26 21:52:32][handlers.py][113]> I:       !замена — запросить замену
+[19.12.26 21:52:32][handlers.py][113]> I:       !инструкция — как войти в аккаунт
+[19.12.26 21:52:32][handlers.py][113]> I:       !помощь — позвать продавца
+[19.12.26 21:53:16][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:53:16][handlers.py][109]> I: └───> DontBabyCry: а где ещё один?
+[19.12.26 21:55:59][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:55:59][handlers.py][109]> I: └───> DontBabyCry: https://sfunpay.com/s/chat/wa/ks/waks3ze7jq754nwzpry8.jpg
+[19.12.26 21:56:24][cardinal.py][661]> I: Отправил сообщение в чат users-2384513-13925298.
+[19.12.26 21:56:25][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:56:25][handlers.py][109]> I: └───> ParadiseDLC: Привет, дома буду выдам
+[19.12.26 21:56:30][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:56:30][handlers.py][109]> I: └───> DontBabyCry: !замена
+[19.12.26 21:56:32][cardinal.py][661]> I: Отправил сообщение в чат users-2384513-13925298.
+[19.12.26 21:56:36][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:56:36][handlers.py][109]> I: └───> DontBabyCry: Оке, жду
+[19.12.26 21:56:36][handlers.py][111]> I:       ParadiseDLC: Продавцу уже отправлено ваше обращение, ждите ответа.
+[19.12.26 21:56:43][cardinal.py][661]> I: Отправил сообщение в чат users-2384513-13925298.
+[19.12.26 21:56:45][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 21:56:45][handlers.py][109]> I: └───> ParadiseDLC: Замена не работает пока что
+[19.12.26 21:56:53][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:56:53][handlers.py][109]> I: └───> ANGRY3234: бля ты сможешь акки с фулловым кодексом и не общим продавать по 1.5$?
+[19.12.26 21:56:58][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:56:58][handlers.py][109]> I: └───> ANGRY3234: там все равно себес гроши
+[19.12.26 21:57:07][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:57:07][handlers.py][109]> I: └───> ANGRY3234: мне лень искать как вы делаете их
+[19.12.26 21:57:11][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 21:57:15][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:57:15][handlers.py][109]> I: └───> ParadiseDLC: Ну так мне выхлопа больше же
+[19.12.26 21:57:54][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:57:54][handlers.py][109]> I: └───> ANGRY3234: за скок способ продашь как триалку лутать?
+[19.12.26 21:58:41][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 21:58:42][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:58:42][handlers.py][109]> I: └───> ParadiseDLC: Там не триал а бот один, 5 соток и дам те бота
+[19.12.26 21:59:12][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:59:12][handlers.py][109]> I: └───> ANGRY3234: сколько себес?
+[19.12.26 21:59:17][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:59:17][handlers.py][109]> I: └───> ANGRY3234: акка
+[19.12.26 21:59:25][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 21:59:26][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:59:26][handlers.py][109]> I: └───> ParadiseDLC: 0)
+[19.12.26 21:59:39][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 21:59:39][handlers.py][109]> I: └───> ANGRY3234: за 500 р дашь бота?
+[19.12.26 22:00:02][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 22:00:05][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:00:05][handlers.py][109]> I: └───> ANGRY3234: а
+[19.12.26 22:00:05][handlers.py][111]> I:       ParadiseDLC: Да
+[19.12.26 22:00:05][handlers.py][111]> I:       ANGRY3234: ты про баксы?
+[19.12.26 22:00:05][handlers.py][111]> I:       ANGRY3234: а
+[19.12.26 22:00:10][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:00:10][handlers.py][109]> I: └───> ANGRY3234: бля
+[19.12.26 22:00:10][handlers.py][111]> I:       ANGRY3234: ну давай
+[19.12.26 22:00:15][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:00:15][handlers.py][109]> I: └───> ANGRY3234: сделаешь лот ?
+[19.12.26 22:00:15][handlers.py][111]> I:       ANGRY3234: я оплачу
+[19.12.26 22:01:20][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 22:01:23][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:01:23][handlers.py][109]> I: └───> ParadiseDLC: Ты за 500 баксов хотел взять?
+[19.12.26 22:01:36][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:01:36][handlers.py][109]> I: └───> ANGRY3234: та не, за 500 баксов я не возьму
+[19.12.26 22:01:41][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:01:41][handlers.py][109]> I: └───> ANGRY3234: я себе лучше куплю 3 макса клода
+[19.12.26 22:01:44][cardinal.py][675]> E: Не удалось отправить сообщение в чат users-884406-13925298: Учетная запись заблокирована.
+[19.12.26 22:01:44][cardinal.py][676]> D: TRACEBACK
+Traceback (most recent call last):
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\cardinal.py", line 655, in send_message
+    msg = self.account.send_message(chat_id, entity, chat_name,
+                                    interlocutor_id,
+                                    None, not self.old_mode_enabled,
+                                    self.old_mode_enabled,
+                                    self.keep_sent_messages_unread and self.old_mode_enabled)
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 1192, in send_message
+    raise exceptions.MessageNotDeliveredError(response, error_text, chat_id)
+FunPayAPI.common.exceptions.MessageNotDeliveredError: Ошибка запроса к https://funpay.com/runner/ .
+Метод: POST .
+Статус-код ответа: 200 .
+Заголовки запроса: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36', 'Accept-Encoding': 'gzip, deflate, br', 'accept': '*/*', 'Connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded; charset=UTF-8', 'x-requested-with': 'XMLHttpRequest', 'FunPay-Client': 'FunPayCardinal/0.1.18.1', 'cookie': 'HIDDEN', 'Content-Length': '559'} .
+Тело запроса: objects=%5B%7B%22type%22%3A+%22chat_node%22%2C+%22id%22%3A+%22users-884406-13925298%22%2C+%22tag%22%3A+%22fxylalkg%22%2C+%22data%22%3A+%7B%22node%22%3A+%22users-884406-13925298%22%2C+%22last_message%22%3A+5481329665%2C+%22content%22%3A+%22%22%7D%7D%5D&request=%7B%22action%22%3A+%22chat_message%22%2C+%22data%22%3A+%7B%22node%22%3A+%22users-884406-13925298%22%2C+%22last_message%22%3A+0%2C+%22content%22%3A+%22%5Cu2061%5Cu041d%5Cu0430%5Cu043f%5Cu0438%5Cu0448%5Cu0438+%5Cu043c%5Cu043d%5Cu0435+%5Cu0432+t%5Cu0433+valer_ia566%22%7D%7D&csrf_token=bpu6qh5h6rja64qj .
+Текст ответа: {"objects":[{"type":"chat_node","id":"users-884406-13925298","tag":"pg8zn3t5","data":{"node":{"id":310723072,"name":"users-884406-13925298","silent":false},"messages":[{"id":5481329794,"author":884406,"html":"<div class=\"chat-msg-item\" id=\"message-5481329794\">\n    \n    <div class=\"chat-message\">\n        \n        \n        \n        \n        <div class=\"chat-msg-body\">\n                            <div class=\"chat-msg-text\">за такиеб абки<\/div>\n            \n            \n                    <\/div>\n\n            <\/div>\n<\/div>"},{"id":5481329863,"author":884406,"html":"<div class=\"chat-msg-item\" id=\"message-5481329863\">\n    \n    <div class=\"chat-message\">\n        \n        \n        \n        \n        <div class=\"chat-msg-body\">\n                            <div class=\"chat-msg-text\">)<\/div>\n            \n            \n                    <\/div>\n\n            <\/div>\n<\/div>"}],"hasHistory":true}}],"response":{"error":"Учетная запись заблокирована."}}
+[19.12.26 22:01:45][runner.py][431]> E: FunPay сообщил, что chat_bookmarks недоступен в текущей сессии. Проверяю аккаунт.
+[19.12.26 22:01:49][cardinal.py][756]> E: Аккаунт заблокирован (причина: chat_spam, до: навсегда).
+[19.12.26 22:01:49][cardinal.py][757]> D: Ошибка запроса к https://funpay.com/api/account/get .Метод: GET .Статус-код ответа: 200 .Заголовки запроса: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36', 'Accept-Encoding': 'gzip, deflate, br', 'accept': 'application/json', 'Connection': 'keep-alive', 'FunPay-Client': 'FunPayCardinal/0.1.18.1', 'cookie': 'HIDDEN'} .Тело запроса: None .Текст ответа: {"status":"SUCCESS","data":{"user_id":13925298,"username":"ParadiseDLC","avatar":{"small_url":"https:\/\/sfunpay.com\/s\/avatar\/zr\/2o\/zr2offvq8k5bdf5p38ar.jpg","large_url":"https:\/\/sfunpay.com\/s\/avatar\/yr\/ly\/yrlyqonn851w9dilljna.jpg"},"locale":"ru","created_at":"2025-02-15T08:17:37Z","rating":4.9,"review_count":35,"currency":null,"is_seller":null,"balances":null,"deal":null,"banned":true,"ban":{"expires_at":null,"reason":"chat_spam","comment":null},"session":{"csrf_token":"bpu6qh5h6rja64qj","logout_url":"https:\/\/funpay.com\/account\/logout?token=1605606305882ec7"}}}
+[19.12.26 22:01:49][cardinal.py][300]> E: Работа с аккаунтом приостановлена: аккаунт заблокирован (причина: chat_spam, до: навсегда). Получение событий и автоподнятие лотов остановлены.
+[19.12.26 22:01:49][cardinal.py][842]> W: Повторю попытку через 5 секунд(-у/-ы)...
+[19.12.26 22:01:55][cardinal.py][756]> E: Аккаунт заблокирован (причина: chat_spam, до: навсегда).
+[19.12.26 22:01:55][cardinal.py][757]> D: Ошибка запроса к https://funpay.com/api/account/get .Метод: GET .Статус-код ответа: 200 .Заголовки запроса: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36', 'Accept-Encoding': 'gzip, deflate, br', 'accept': 'application/json', 'Connection': 'keep-alive', 'FunPay-Client': 'FunPayCardinal/0.1.18.1', 'cookie': 'HIDDEN'} .Тело запроса: None .Текст ответа: {"status":"SUCCESS","data":{"user_id":13925298,"username":"ParadiseDLC","avatar":{"small_url":"https:\/\/sfunpay.com\/s\/avatar\/zr\/2o\/zr2offvq8k5bdf5p38ar.jpg","large_url":"https:\/\/sfunpay.com\/s\/avatar\/yr\/ly\/yrlyqonn851w9dilljna.jpg"},"locale":"ru","created_at":"2025-02-15T08:17:37Z","rating":4.9,"review_count":35,"currency":null,"is_seller":null,"balances":null,"deal":null,"banned":true,"ban":{"expires_at":null,"reason":"chat_spam","comment":null},"session":{"csrf_token":"bpu6qh5h6rja64qj","logout_url":"https:\/\/funpay.com\/account\/logout?token=1605606305882ec7"}}}
+[19.12.26 22:01:55][cardinal.py][842]> W: Повторю попытку через 12 секунд(-у/-ы)...
+[19.12.26 22:02:02][runner.py][431]> E: FunPay сообщил, что chat_bookmarks недоступен в текущей сессии. Проверяю аккаунт.
+[19.12.26 22:02:07][cardinal.py][756]> E: Аккаунт заблокирован (причина: chat_spam, до: навсегда).
+[19.12.26 22:02:07][cardinal.py][757]> D: Ошибка запроса к https://funpay.com/api/account/get .Метод: GET .Статус-код ответа: 200 .Заголовки запроса: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36', 'Accept-Encoding': 'gzip, deflate, br', 'accept': 'application/json', 'Connection': 'keep-alive', 'FunPay-Client': 'FunPayCardinal/0.1.18.1', 'cookie': 'HIDDEN'} .Тело запроса: None .Текст ответа: {"status":"SUCCESS","data":{"user_id":13925298,"username":"ParadiseDLC","avatar":{"small_url":"https:\/\/sfunpay.com\/s\/avatar\/zr\/2o\/zr2offvq8k5bdf5p38ar.jpg","large_url":"https:\/\/sfunpay.com\/s\/avatar\/yr\/ly\/yrlyqonn851w9dilljna.jpg"},"locale":"ru","created_at":"2025-02-15T08:17:37Z","rating":4.9,"review_count":35,"currency":null,"is_seller":null,"balances":null,"deal":null,"banned":true,"ban":{"expires_at":null,"reason":"chat_spam","comment":null},"session":{"csrf_token":"bpu6qh5h6rja64qj","logout_url":"https:\/\/funpay.com\/account\/logout?token=1605606305882ec7"}}}
+[19.12.26 22:02:07][cardinal.py][842]> W: Повторю попытку через 19 секунд(-у/-ы)...
+[19.12.26 22:02:26][cardinal.py][756]> E: Аккаунт заблокирован (причина: chat_spam, до: навсегда).
+[19.12.26 22:02:26][cardinal.py][757]> D: Ошибка запроса к https://funpay.com/api/account/get .Метод: GET .Статус-код ответа: 200 .Заголовки запроса: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36', 'Accept-Encoding': 'gzip, deflate, br', 'accept': 'application/json', 'Connection': 'keep-alive', 'FunPay-Client': 'FunPayCardinal/0.1.18.1', 'cookie': 'HIDDEN'} .Тело запроса: None .Текст ответа: {"status":"SUCCESS","data":{"user_id":13925298,"username":"ParadiseDLC","avatar":{"small_url":"https:\/\/sfunpay.com\/s\/avatar\/zr\/2o\/zr2offvq8k5bdf5p38ar.jpg","large_url":"https:\/\/sfunpay.com\/s\/avatar\/yr\/ly\/yrlyqonn851w9dilljna.jpg"},"locale":"ru","created_at":"2025-02-15T08:17:37Z","rating":4.9,"review_count":35,"currency":null,"is_seller":null,"balances":null,"deal":null,"banned":true,"ban":{"expires_at":null,"reason":"chat_spam","comment":null},"session":{"csrf_token":"bpu6qh5h6rja64qj","logout_url":"https:\/\/funpay.com\/account\/logout?token=1605606305882ec7"}}}
+[19.12.26 22:02:26][cardinal.py][842]> W: Повторю попытку через 38 секунд(-у/-ы)...
+[19.12.26 22:03:05][cardinal.py][756]> E: Аккаунт заблокирован (причина: chat_spam, до: навсегда).
+[19.12.26 22:03:05][cardinal.py][757]> D: Ошибка запроса к https://funpay.com/api/account/get .Метод: GET .Статус-код ответа: 200 .Заголовки запроса: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36', 'Accept-Encoding': 'gzip, deflate, br', 'accept': 'application/json', 'Connection': 'keep-alive', 'FunPay-Client': 'FunPayCardinal/0.1.18.1', 'cookie': 'HIDDEN'} .Тело запроса: None .Текст ответа: {"status":"SUCCESS","data":{"user_id":13925298,"username":"ParadiseDLC","avatar":{"small_url":"https:\/\/sfunpay.com\/s\/avatar\/zr\/2o\/zr2offvq8k5bdf5p38ar.jpg","large_url":"https:\/\/sfunpay.com\/s\/avatar\/yr\/ly\/yrlyqonn851w9dilljna.jpg"},"locale":"ru","created_at":"2025-02-15T08:17:37Z","rating":4.9,"review_count":35,"currency":null,"is_seller":null,"balances":null,"deal":null,"banned":true,"ban":{"expires_at":null,"reason":"chat_spam","comment":null},"session":{"csrf_token":"bpu6qh5h6rja64qj","logout_url":"https:\/\/funpay.com\/account\/logout?token=1605606305882ec7"}}}
+[19.12.26 22:03:05][cardinal.py][842]> W: Повторю попытку через 88 секунд(-у/-ы)...
+[19.12.26 22:04:34][cardinal.py][752]> I: Сессия обновлена.
+[19.12.26 22:04:34][cardinal.py][319]> I: Авторизация восстановлена, работа с аккаунтом возобновлена.
+[19.12.26 22:04:35][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:04:35][handlers.py][109]> I: └───> ANGRY3234: за такиеб абки
+[19.12.26 22:04:35][handlers.py][111]> I:       ANGRY3234: )
+[19.12.26 22:04:35][handlers.py][111]> I:       ANGRY3234: за че откинули
+[19.12.26 22:04:35][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Magnus (CID: 310762499):
+[19.12.26 22:04:35][handlers.py][109]> I: └───> Magnus: Здравствуйте.
+[19.12.26 22:04:35][handlers.py][113]> I:       
+[19.12.26 22:04:35][handlers.py][113]> I:       Вы нарушили правило FunPay: «Запрещена передача другому пользователю контактных данных (Telegram, Discord, ВКонтакте, телефон и др.) любым способом. Использование контактных данных, полученных от другого пользователя. Связь с покупателем в игре после выполнения его заказа».
+[19.12.26 22:04:35][handlers.py][113]> I:       
+[19.12.26 22:04:35][handlers.py][113]> I:       Просьбы поделиться контактами, согласие на обмен контактами и намёки на это также считаются нарушением правил.
+[19.12.26 22:04:35][handlers.py][113]> I:       
+[19.12.26 22:04:35][handlers.py][113]> I:       Санкции за данное нарушение — бессрочная блокировка аккаунта и отказ в любых выплатах.
+[19.12.26 22:04:35][handlers.py][113]> I:       
+[19.12.26 22:04:35][handlers.py][113]> I:       При первом подобном нарушении мы делаем вам предупреждение и надеемся, что вы больше не станете нарушать наши правила. Однако вам стоит иметь в виду, что теперь мы будем следить за вами тщательнее, чем за остальными пользователями.
+[19.12.26 22:04:35][handlers.py][113]> I:       
+[19.12.26 22:04:35][handlers.py][113]> I:       Пожалуйста, перечитайте правила: https://funpay.com/trade/info и сделайте правильные выводы из сложившейся ситуации.
+[19.12.26 22:04:35][handlers.py][113]> I:       
+[19.12.26 22:04:35][handlers.py][113]> I:       Лог вашего нарушения:
+[19.12.26 22:04:35][handlers.py][113]> I:       напиши мне в tг valer_ia566	19.12.2026 20:01
+[19.12.26 22:05:52][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:05:52][handlers.py][109]> I: └───> ANGRY3234: че продашь бота?
+[19.12.26 22:06:23][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Besechkaa (CID: 310729153):
+[19.12.26 22:06:23][handlers.py][109]> I: └───> FunPay: Покупатель Besechkaa подтвердил успешное выполнение заказа #V2NW4M9C и отправил деньги продавцу ParadiseDLC.
+[19.12.26 22:09:21][runner.py][867]> E: Произошла ошибка при получении событий. (ничего страшного, если это сообщение появляется нечасто).
+[19.12.26 22:09:21][runner.py][869]> D: TRACEBACK
+Traceback (most recent call last):
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 468, in _make_request
+    six.raise_from(e, None)
+    ~~~~~~~~~~~~~~^^^^^^^^^
+  File "<string>", line 3, in raise_from
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 463, in _make_request
+    httplib_response = conn.getresponse()
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 723, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1315, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1149, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 489, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<8 lines>...
+        timeout=timeout,
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 802, in urlopen
+    retries = retries.increment(
+        method, url, error=e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 59, in increment
+    raise error.with_traceback(_stacktrace)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 716, in urlopen
+    httplib_response = self._make_request(
+        conn,
+    ...<5 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 358, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, "Read timed out. (read timeout=%s)" % timeout_value
+    )
+urllib3.exceptions.ReadTimeoutError: SOCKSHTTPSConnectionPool(host='funpay.com', port=443): Read timed out. (read timeout=10)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\updater\runner.py", line 830, in listen
+    updates_objects = self.get_updates()["objects"]
+                      ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\updater\runner.py", line 442, in get_updates
+    response = self.account.abuse_runner(last_msg_event_tag=self.__last_msg_event_tag,
+                                           last_order_event_tag=self.__last_order_event_tag)
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 598, in abuse_runner
+    return self.runner.get_result(payload_data)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\updater\runner.py", line 225, in get_result
+    raise result
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\updater\runner.py", line 355, in loop
+    result = self.account.runner_request(self.__fill_request_data(request_data))
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 511, in runner_request
+    response = self.method("post", "runner/", headers, payload, raise_not_200=True)
+  File "C:\Users\kosta\Desktop\FunPayCardinal-0.1.18.1\FunPayAPI\account.py", line 313, in method
+    response = self.session.request(url=link, data=payload, allow_redirects=False, **kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 587, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 701, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\kosta\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 578, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: SOCKSHTTPSConnectionPool(host='funpay.com', port=443): Read timed out. (read timeout=10)
+[19.12.26 22:10:29][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 22:10:32][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:10:32][handlers.py][109]> I: └───> ParadiseDLC: Да, 5 шт акков оплати прост
+[19.12.26 22:10:40][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:10:40][handlers.py][109]> I: └───> ANGRY3234: ща
+[19.12.26 22:11:20][handlers.py][470]> I: Новый заказ! ID: #P3GQ44R5
+[19.12.26 22:11:20][handlers.py][520]> I: Лот не найден в конфиге авто-выдачи!
+[19.12.26 22:11:20][handlers.py][632]> I: Получаю информацию о лотах...
+[19.12.26 22:11:22][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 22:11:22][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:11:22][handlers.py][109]> I: └───> FunPay: Покупатель ANGRY3234 оплатил заказ #P3GQ44R5. ChatGPT, Аккаунты, 🌟 [Plus] Аккаунт ChatGPT PLUS👑ПОДПИСКА НА МЕСЯЦ🔥, Продажа, Plus, 5 шт.
+[19.12.26 22:11:22][handlers.py][113]> I:       ANGRY3234, не забудьте потом нажать кнопку «Подтвердить выполнение заказа».
+[19.12.26 22:11:22][handlers.py][111]> I:       ParadiseDLC: 🔑 Твой аккаунт · заявка #175
+[19.12.26 22:11:22][handlers.py][113]> I:       
+[19.12.26 22:11:22][handlers.py][113]> I:       kholbyprochaknugepi68@googlemail.com----Nhincaigi7979----GECSDY3YXNIAPPZ36AVUWFOVAHDJ2DGJ
+[19.12.26 22:11:22][handlers.py][113]> I:       
+[19.12.26 22:11:22][handlers.py][113]> I:       Формат: логин----пароль----2FA. Сохрани данные и никому их не пересылай.
+[19.12.26 22:11:22][handlers.py][113]> I:       
+[19.12.26 22:11:22][handlers.py][113]> I:       🔐 Как получить код 2FA для входа
+[19.12.26 22:11:22][handlers.py][113]> I:       1. Открой сайт 2fa.live (https://2fa.live/).
+[19.12.26 22:11:22][handlers.py][113]> I:       2. Вставь в поле на сайте ключ 2FA — последнюю часть строки после «----»:
+[19.12.26 22:11:22][handlers.py][113]> I:       GECSDY3YXNIAPPZ36AVUWFOVAHDJ2DGJ
+[19.12.26 22:11:22][handlers.py][113]> I:       3. Нажми «Submit» — сайт покажет 6-значный код. Введи его при входе в аккаунт.
+[19.12.26 22:11:22][handlers.py][113]> I:       Код меняется каждые 30 секунд: если не подошёл, получи новый.
+[19.12.26 22:11:22][handlers.py][111]> I:       ANGRY3234: бота без @ кинь
+[19.12.26 22:11:26][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:11:26][handlers.py][109]> I: └───> ParadiseDLC: Спасибо за заказ #P3GQ44R5!
+[19.12.26 22:11:26][handlers.py][113]> I:       Команды в этом чате
+[19.12.26 22:11:26][handlers.py][113]> I:       !замена — запросить замену
+[19.12.26 22:11:26][handlers.py][113]> I:       !инструкция — как войти в аккаунт
+[19.12.26 22:11:26][handlers.py][113]> I:       !помощь — позвать продавца
+[19.12.26 22:12:51][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 22:12:52][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:12:52][handlers.py][109]> I: └───> ParadiseDLC: GptsantaAI
+[19.12.26 22:13:54][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:13:54][handlers.py][109]> I: └───> ANGRY3234: ща
+[19.12.26 22:13:54][handlers.py][111]> I:       ANGRY3234: https://sfunpay.com/s/chat/bw/h4/bwh444ux727np4lsdup2.jpg
+[19.12.26 22:13:58][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:13:58][handlers.py][109]> I: └───> ANGRY3234: мозг ебет чет
+[19.12.26 22:16:25][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 22:16:25][handlers.py][109]> I: └───> Akkbuyer46256: че там
+[19.12.26 22:19:12][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 22:19:12][handlers.py][109]> I: └───> Akkbuyer46256: я спаь пошел крч
+[19.12.26 22:19:12][handlers.py][111]> I:       Akkbuyer46256: скинешь акк
+[19.12.26 22:19:17][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 22:19:17][handlers.py][109]> I: └───> Akkbuyer46256: прочекаю
+[19.12.26 22:19:26][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:19:26][handlers.py][109]> I: └───> ANGRY3234: а баллы как эти ебучие копить?)
+[19.12.26 22:26:12][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Qosmorson (CID: 309372160):
+[19.12.26 22:26:12][handlers.py][109]> I: └───> Qosmorson: Так можно замену?
+[19.12.26 22:26:17][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Qosmorson (CID: 309372160):
+[19.12.26 22:26:17][handlers.py][109]> I: └───> Qosmorson: Тут вот
+[19.12.26 22:27:01][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Qosmorson (CID: 309372160):
+[19.12.26 22:27:01][handlers.py][109]> I: └───> Qosmorson: https://sfunpay.com/s/chat/mi/8l/mi8l1uj16p2wla6ep12l.jpg
+[19.12.26 22:38:31][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 22:38:32][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:38:32][handlers.py][109]> I: └───> ParadiseDLC: Дому буду выдам
+[19.12.26 22:38:49][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:38:49][handlers.py][109]> I: └───> ANGRY3234: ок
+[19.12.26 22:39:56][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 22:39:57][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:39:57][handlers.py][109]> I: └───> ParadiseDLC: Баллы копить чтоб Рефов искать, по твоей ссылке тип зашел и на каналы подписался +1 балл
+[19.12.26 22:40:15][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:40:15][handlers.py][109]> I: └───> ANGRY3234: ну я пон
+[19.12.26 22:40:20][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:40:20][handlers.py][109]> I: └───> ANGRY3234: а где купить накрутку можно
+[19.12.26 22:48:16][cardinal.py][661]> I: Отправил сообщение в чат users-884406-13925298.
+[19.12.26 22:48:16][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:48:16][handlers.py][109]> I: └───> ParadiseDLC: У челиков по рублю, там подписаться надо, обычная накрутка не сработает
+[19.12.26 22:48:51][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:48:51][handlers.py][109]> I: └───> ANGRY3234: бля я всем пишу пишут нету акков свободных
+[19.12.26 22:58:01][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:58:01][handlers.py][109]> I: └───> ANGRY3234: поможешь с этим?
+[19.12.26 22:58:14][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:58:14][handlers.py][109]> I: └───> ParadiseDLC: бля чесн сам не знаю как помочь
+[19.12.26 22:58:19][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:58:19][handlers.py][109]> I: └───> ParadiseDLC: у меня свои каналы крупые
+[19.12.26 22:58:23][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 22:58:23][handlers.py][109]> I: └───> ParadiseDLC: я там рефку рекламил
+[19.12.26 22:58:37][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Qosmorson (CID: 309372160):
+[19.12.26 22:58:37][handlers.py][109]> I: └───> ParadiseDLC: привет,сейчас выдам
+[19.12.26 23:00:28][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Akkbuyer46256 (CID: 310749372):
+[19.12.26 23:00:28][handlers.py][109]> I: └───> ParadiseDLC: murmurs.gaiter3m@icloud.com--- iv!LeVppm6Ut5.Y6 ----ARIMH4K46XPZXXJCDXXDA646ISU6DT7U
+[19.12.26 23:00:37][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем DontBabyCry (CID: 310758618):
+[19.12.26 23:00:37][handlers.py][109]> I: └───> ParadiseDLC: murmurs.gaiter3m@icloud.com--- iv!LeVppm6Ut5.Y6 ----ARIMH4K46XPZXXJCDXXDA646ISU6DT7U
+[19.12.26 23:01:03][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем Qosmorson (CID: 309372160):
+[19.12.26 23:01:03][handlers.py][109]> I: └───> ParadiseDLC: murmurs.gaiter3m@icloud.com--- iv!LeVppm6Ut5.Y6 ----ARIMH4K46XPZXXJCDXXDA646ISU6DT7U
+[19.12.26 23:01:03][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 23:01:03][handlers.py][109]> I: └───> ParadiseDLC: подтверди бота кстати
+[19.12.26 23:01:39][handlers.py][104]> I: ┌── Новое сообщение в переписке с пользователем ANGRY3234 (CID: 310723072):
+[19.12.26 23:01:39][handlers.py][109]> I: └───> ParadiseDLC: ой бля бота
+[19.12.26 23:01:39][handlers.py][111]> I:       ParadiseDLC: получение
+[19.12.26 23:09:24][main.py][89]> D: ------------------------------------------------------------------
+[19.12.26 23:09:24][main.py][118]> I: Загружаю конфиг _main.cfg...
+[19.12.26 23:09:24][main.py][123]> I: Загружаю конфиг auto_response.cfg...
+[19.12.26 23:09:24][main.py][127]> I: Загружаю конфиг auto_delivery.cfg...
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из handlers.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из announcements.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из plugins.chatgpt_plus.py зарегистрированы.
+[19.12.26 23:09:24][bot.py][1271]> I: Telegram бот инициализирован.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.auto_response_cp.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.auto_delivery_cp.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.config_loader_cp.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.templates_cp.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.plugins_cp.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.file_uploader.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.authorized_users_cp.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.proxy_cp.py зарегистрированы.
+[19.12.26 23:09:24][cardinal.py][1066]> I: Хэндлеры из tg_bot.default_cp.py зарегистрированы.
